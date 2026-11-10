@@ -85,7 +85,7 @@ export default function BugModal({ initialData, onClose, onSaved }) {
     <div style={{ position: 'fixed', inset: 0, background: 'rgba(0,0,0,0.45)', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', zIndex: 1000, padding: '24px 16px', overflowY: 'auto' }}>
       <div role="dialog" aria-modal="true" aria-labelledby="bug-modal-title" style={{ background: 'var(--surface)', borderRadius: 10, width: '100%', maxWidth: 580, padding: 28, marginBottom: 24 }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 22 }}>
-          <h2 id="bug-modal-title" style={{ margin: 0, fontSize: 18, fontWeight: 700 }}>{initialData ? 'Edit Bug' : 'New Bug'}</h2>
+          <h2 id="bug-modal-title" style={{ margin: 0, fontSize: 18, fontWeight: 700 }}>{initialData ? 'Edit Bug' : 'Report Bug'}</h2>
           <button onClick={onClose} style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-faint)', display: 'flex', padding: 4 }} aria-label="Close"><X size={20} /></button>
         </div>
 

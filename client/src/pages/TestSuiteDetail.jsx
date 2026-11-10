@@ -77,7 +77,6 @@ function SortableCase({ item, onRemove }) {
       <Badge value={item.severity} map={SEVERITY_STYLES} />
       <Badge value={item.status} map={TC_STATUS_STYLES} />
       <button
-        aria-label={`Remove ${item.title} from suite`}
         onClick={() => onRemove(item.id)}
         style={{ background: 'none', border: 'none', cursor: 'pointer', color: 'var(--text-faint)', padding: '3px 5px', display: 'flex', borderRadius: 4, marginLeft: 4, flexShrink: 0 }}
         onMouseEnter={e => e.currentTarget.style.color = '#ef4444'}

@@ -134,7 +134,7 @@ export default function TestCases() {
             onClick={() => { setEditTarget(null); setModalOpen(true); }}
             style={{ display: 'flex', alignItems: 'center', gap: 6, background: '#2563eb', color: '#fff', border: 'none', padding: '8px 16px', borderRadius: 6, cursor: 'pointer', fontWeight: 600, fontSize: 14 }}
           >
-            <Plus size={15} /> New Test Case
+            <Plus size={15} /> New Tset Case
           </button>
         </div>
       </div>
